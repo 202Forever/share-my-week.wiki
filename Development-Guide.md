@@ -1,8 +1,3 @@
-# ShareMyWeek
-An friendly web app for picking events based on everyone's availability and budget
-
-## Development
-
 #### IDE
 
 You'll need a version of [Maven] 3.1 for your IDE. You can install a IDE that comes with it, or install your own.
