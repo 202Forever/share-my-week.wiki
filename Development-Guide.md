@@ -133,8 +133,8 @@ Start the test email server:
 
 > You can add whitelist, blacklist configuration. Add config files to config/. For example:
 
-1. $ ```echo .* > config/rcpt_to.access.blacklist_regex```
-2. $ ```echo test1@sharemyweek.com > rcpt_to.access.whitelist```.
+1. $ ```echo ".*" > haraka-def/config/rcpt_to.access.blacklist_regex```
+2. $ ```echo test1@sharemyweek.com > haraka-def/config/rcpt_to.access.whitelist```.
 3. Restart smtpeshka.
 
 As result, only test1@sharemyweek.com can recieve email from the server. See more tips: http://haraka.github.io/manual/plugins/access.html
