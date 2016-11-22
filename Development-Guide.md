@@ -2,10 +2,10 @@
 
 You'll need a version of [Maven] 3.1 for your IDE. You can install a IDE that comes with it, or install your own.
 
-So far a good work environment consist of [Eclipse] EE for back-end and [Atom] for front-end. [Intellij] works well in both areas.
+So far a good work environment consist of [Eclipse] EE for back-end and [Atom] for front-end. [Intellij] works well and in both areas (Ultimate Edition).
 Metadata directories have been added to .gitignore
 
-> The Project relies on Lombok in order to automatically generate sources from Java class with getters and setters. For Eclipse, you'll need to download and run [lombok.jar] to install the plugin. Make sure to have Eclipse closed. If you still see errors in your workspace, clean project and build.
+> The Project relies on Lombok in order to automatically generate sources from Java class with getters and setters. For Eclipse, you'll need to download and run [lombok.jar] to install the plugin. Make sure to have Eclipse closed during installing. If you still see errors in your workspace, clean project and build. For Intellij, please install the Lombok plugin.
 
 #### Email Design Guide
 
